@@ -1,2 +1,2 @@
 Welcome to the Gaben wiki!
-![](https://imgur.com/wjAhDaA)
+![gaben](https://imgur.com/wjAhDaA)
